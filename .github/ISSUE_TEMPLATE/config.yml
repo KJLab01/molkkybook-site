@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: FAQ (English)
+    url: https://kjlab01.github.io/molkkybook-site/en/support/
+    about: Check the FAQ first.
+  - name: よくある質問（日本語）
+    url: https://kjlab01.github.io/molkkybook-site/ja/support/
+    about: まずはよくある質問をご確認ください。
