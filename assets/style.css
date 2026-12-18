@@ -35,7 +35,9 @@ body {
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-.wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+/* Horizontal padding only. A shorthand here would override the vertical
+   padding on main.wrap, which is what left headings and footers cramped. */
+.wrap { max-width: 720px; margin: 0 auto; padding-left: 32px; padding-right: 32px; }
 
 header.site {
   border-bottom: 1px solid var(--line);
@@ -45,8 +47,8 @@ header.site .wrap {
   align-items: center;
   gap: 16px;
   flex-wrap: wrap;
-  padding-top: 14px;
-  padding-bottom: 14px;
+  padding-top: 20px;
+  padding-bottom: 20px;
 }
 .brand {
   display: flex;
@@ -67,7 +69,7 @@ nav.site a[aria-current="page"] { color: var(--fg); font-weight: 600; }
   padding: 2px 12px;
 }
 
-main { padding: 40px 0 56px; }
+main { padding-top: 56px; padding-bottom: 80px; }
 
 h1 { font-size: 34px; line-height: 1.25; margin: 0 0 16px; letter-spacing: -0.01em; }
 h2 { font-size: 22px; line-height: 1.35; margin: 40px 0 12px; }
@@ -128,7 +130,8 @@ details[open] summary { margin-bottom: 8px; }
 
 footer.site {
   border-top: 1px solid var(--line);
-  padding: 20px 0 32px;
+  padding-top: 28px;
+  padding-bottom: 48px;
   font-size: 14px;
   color: var(--muted);
 }
