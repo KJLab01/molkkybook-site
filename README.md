@@ -10,4 +10,4 @@ https://kjlab01.github.io/molkkybook-site/
 
 Plain static HTML and CSS served by GitHub Pages from `main`. No build step, no external resources, no trackers.
 
-Questions, bug reports, and feature requests: [Issues](https://github.com/KJLab01/molkkybook-site/issues).
+Questions, bug reports, and feature requests: [contact form](https://forms.gle/8BU374DDvxeQ75b79) (no account needed). Known issues and requests: [Issues](https://github.com/KJLab01/molkkybook-site/issues).
